@@ -13,7 +13,3 @@ keywords = [ "multiset", "data-structure" ]
 description = "A  Multiset (bag) library for MoonBit that supports element frequency counting, set operations, and batch processing"
 
 source = "src"
-
-options(
-  dependencies: { "moonbitlang/core": "latest" },
-)
